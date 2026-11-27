@@ -21,4 +21,3 @@ npm test
 
 - Keep it dependency-free and build-free.
 - Don't edit `js/brdocs/` by hand. Change the library in [brdocs](https://github.com/srmatheusbr221/brdocs) and run `npm run sync`.
-- Mention in the PR if an AI tool helped, same as in the other repos.

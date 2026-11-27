@@ -34,10 +34,6 @@ They check that every file and anchor the page references exists, and that the b
 
 Typos, accessibility problems and broken layouts on small screens are all welcome as issues or PRs. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
-## About AI assistance
-
-The page was designed and built with an AI coding assistant (Claude Code), and then reviewed and tested. Copy and decisions are mine.
-
 ## License
 
 MIT
