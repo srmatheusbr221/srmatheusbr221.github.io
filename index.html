@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>srmatheusbr221: small open source tools</title>
+  <meta name="description" content="Small, dependency-free open source tools: brdocs (CPF/CNPJ), envguard, mdlinks, and notes on working with AI assistants.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;700&family=Spline+Sans+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <a class="skip" href="#projects">Skip to projects</a>
+
+  <header class="top">
+    <a class="brand" href="./">srmatheusbr221</a>
+    <nav aria-label="Main">
+      <a href="#projects">Projects</a>
+      <a href="#playbook">AI notes</a>
+      <a href="#about">About</a>
+      <a href="https://github.com/srmatheusbr221">GitHub</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Small tools for the boring parts of a repo.</h1>
+      <p class="lede">Document validation, env files, broken links. No dependencies, tested, MIT licensed. Try the first one right here: it's the same code the library ships.</p>
+
+      <form class="sheet" id="validator" autocomplete="off" novalidate>
+        <label for="doc">CPF or CNPJ</label>
+        <input id="doc" name="doc" type="text" spellcheck="false" inputmode="text" placeholder="12.ABC.345/01DE-35" aria-describedby="verdict">
+        <p id="verdict" class="verdict" role="status" aria-live="polite" data-state="idle">Type or paste a number. Letters are fine, since July 2026 a CNPJ can have them.</p>
+        <div class="actions">
+          <button type="button" data-make="cpf">Generate CPF</button>
+          <button type="button" data-make="cnpj-alpha">Generate CNPJ with letters</button>
+          <button type="button" data-make="cnpj-num">Generate CNPJ, numbers only</button>
+        </div>
+        <p class="fine">Generated numbers pass the check-digit rules but don't belong to anyone. Nothing you type leaves this page.</p>
+      </form>
+    </section>
+
+    <section id="projects" aria-labelledby="projects-h">
+      <h2 id="projects-h">Projects</h2>
+      <ul class="projects">
+        <li data-repo="brdocs">
+          <div class="what">
+            <h3><a href="https://github.com/srmatheusbr221/brdocs">brdocs</a></h3>
+            <p>CPF, CNPJ (including the new alphanumeric format) and CEP helpers for JavaScript.</p>
+            <code class="cmd" data-copy="npm install github:srmatheusbr221/brdocs">npm install github:srmatheusbr221/brdocs</code>
+          </div>
+          <p class="meta" data-meta>JavaScript, MIT</p>
+        </li>
+        <li data-repo="envguard">
+          <div class="what">
+            <h3><a href="https://github.com/srmatheusbr221/envguard">envguard</a></h3>
+            <p>Checks that <code>.env.example</code> still matches your <code>.env</code> and the variables your code reads. Made for CI.</p>
+            <code class="cmd" data-copy="npx github:srmatheusbr221/envguard">npx github:srmatheusbr221/envguard</code>
+          </div>
+          <p class="meta" data-meta>JavaScript CLI, MIT</p>
+        </li>
+        <li data-repo="mdlinks">
+          <div class="what">
+            <h3><a href="https://github.com/srmatheusbr221/mdlinks">mdlinks</a></h3>
+            <p>Finds broken file links and <code>#anchors</code> in Markdown. Optionally checks web links too.</p>
+            <code class="cmd" data-copy="npx github:srmatheusbr221/mdlinks">npx github:srmatheusbr221/mdlinks</code>
+          </div>
+          <p class="meta" data-meta>JavaScript CLI, MIT</p>
+        </li>
+        <li data-repo="ai-pair-playbook" id="playbook">
+          <div class="what">
+            <h3><a href="https://github.com/srmatheusbr221/ai-pair-playbook">ai-pair-playbook</a></h3>
+            <p>Checklists, templates and a failure log for writing code with an AI assistant: when to use it, how to review its output, and how to say you used it.</p>
+          </div>
+          <p class="meta" data-meta>Docs and templates, MIT</p>
+        </li>
+      </ul>
+      <p class="fine">Open issue counts come live from the GitHub API. Issues labelled <em>good first issue</em> are the ones meant for newcomers.</p>
+    </section>
+
+    <section id="about" aria-labelledby="about-h">
+      <h2 id="about-h">About this work</h2>
+      <p>I build and maintain these in the open. Every repo has tests that run in CI on Linux and Windows, a contributing guide, issue templates and a public roadmap in the issue tracker.</p>
+      <p>I use AI coding assistants (mostly Claude Code) for a lot of the drafting, and every README says so. Tests, review and the final decisions are mine. The <a href="https://github.com/srmatheusbr221/ai-pair-playbook">playbook</a> is where I write down how I check that work.</p>
+      <p>Found a bug or want to help? <a href="https://github.com/srmatheusbr221">Open an issue on any repo</a>. Questions in Portuguese or English are both fine.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>MIT licensed. This site is plain HTML, CSS and JS, <a href="https://github.com/srmatheusbr221/srmatheusbr221.github.io">source on GitHub</a>.</p>
+  </footer>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
